@@ -2,7 +2,7 @@
 // Fetches tank levels from tcbrine.com and updates the database
 
 const SUPABASE_URL = 'https://cqfvypmrogoootehsdfh.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNxZnZ5cG1yb2dvb290ZWhzZGZoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU2Mzk1ODcsImV4cCI6MjA5MTIxNTU4N30.rGxaQsZhyjy7gaw7ZHmAVyKW1phQP2Ea4ZhHuWBeH_Q';
+const SUPABASE_KEY = 'sb_publishable_62OISJ3CaIQt_UGluTW5_Q_M7oA_bye';
 
 // Map scraped station names to database station names/IDs
 // Database IDs from the stations table
